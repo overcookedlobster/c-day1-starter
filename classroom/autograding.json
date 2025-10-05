@@ -1,0 +1,64 @@
+{
+  "tests": [
+    {
+      "name": "Build Check",
+      "setup": "sudo apt-get update && sudo apt-get install -y gcc make",
+      "run": "make clean && make all",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 60,
+      "points": 10
+    },
+    {
+      "name": "Hello World Output",
+      "setup": "",
+      "run": "./bin/hello_world",
+      "input": "",
+      "output": "Hello, World!",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 18
+    },
+    {
+      "name": "Variables Output",
+      "setup": "",
+      "run": "./bin/variables",
+      "input": "",
+      "output": "Integer: 10\nFloat: 3.140000\nChar: A",
+      "comparison": "similar",
+      "timeout": 10,
+      "points": 18
+    },
+    {
+      "name": "Input Output Functionality",
+      "setup": "",
+      "run": "echo '42' | ./bin/input_output",
+      "input": "",
+      "output": "42",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 18
+    },
+    {
+      "name": "Arithmetic Operations",
+      "setup": "",
+      "run": "./bin/arithmetic",
+      "input": "",
+      "output": "Addition: 9\nSubtraction: 1\nMultiplication: 18\nDivision: 1\nModulus: 2",
+      "comparison": "similar",
+      "timeout": 10,
+      "points": 18
+    },
+    {
+      "name": "Type Conversion",
+      "setup": "",
+      "run": "./bin/type_conversion",
+      "input": "",
+      "output": "Implicit: 2.500000\nExplicit: 2",
+      "comparison": "similar",
+      "timeout": 10,
+      "points": 18
+    }
+  ]
+}
